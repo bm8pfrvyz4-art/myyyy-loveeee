@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Baby</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+margin:0;
+background:linear-gradient(to bottom,#2b0000,#ff4f81);
+font-family:Arial;
+overflow-x:hidden;
+text-align:center;
+color:white;
+}
+
+/* TITLE */
+h1{
+font-family:'Great Vibes', cursive;
+font-size:65px;
+color:#ffd1dc;
+text-shadow:0 0 20px #ff4f81;
+margin-top:20px;
+}
+
+/* ENVELOPE */
+#envelope{
+font-size:85px;
+cursor:pointer;
+margin-top:80px;
+animation:float 3s ease-in-out infinite;
+}
+
+/* MAIN SECTION */
+.container{
+display:none;
+justify-content:center;
+align-items:center;
+gap:30px;
+margin-top:40px;
+}
+
+/* SIDE FLOWERS */
+.side{
+font-size:45px;
+animation:float 3s ease-in-out infinite;
+filter:drop-shadow(0 0 10px pink);
+}
+
+/* TEDDY */
+.bear{
+width:280px;
+animation:float 3s ease-in-out infinite;
+filter:drop-shadow(0 0 20px pink);
+}
+
+/* LETTER */
+#letter{
+display:none;
+width:85%;
+margin:30px auto;
+background:rgba(0,0,0,0.45);
+padding:25px;
+border-radius:20px;
+line-height:1.8;
+font-size:18px;
+min-height:120px;
+white-space:pre-wrap;
+box-shadow:0 0 20px rgba(255,192,203,0.5);
+}
+
+/* FLOAT */
+@keyframes float{
+0%{transform:translateY(0);}
+50%{transform:translateY(-12px);}
+100%{transform:translateY(0);}
+}
+
+/* FALLING ROSES */
+.rose{
+position:fixed;
+top:-20px;
+font-size:22px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+to{
+transform:translateY(120vh);
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Happy Birthday Baby ❤️</h1>
+
+<!-- ENVELOPE -->
+<div id="envelope" onclick="openLetter()">💌</div>
+
+<!-- HIDDEN BEAR -->
+<div class="container" id="bearContainer">
+
+<div class="side">🌹</div>
+
+<img class="bear" src="https://cdn-icons-png.flaticon.com/512/3069/3069172.png">
+
+<div class="side">🌸</div>
+
+</div>
+
+<!-- LETTER -->
+<div id="letter"></div>
+
+<!-- MUSIC -->
+<audio id="music" loop>
+<source src="https://files.catbox.moe/8f6m7a.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+
+/* YOUR MESSAGE */
+let message = `
+
+
+happy birthday my princess ur turning 14 U STILL A BABYYYYYY butttt during the 10 months we have been together i woudnt want to change a thing about us during these 10 months youve shown me what love really is and im thankful to you about that youve been  so special to me i cant imagine a life without you simply because i love you so much i want to marry you we are young theres time but imagine telling our kids that we were in love since when we were teens? woudnt it be amazing like our love story how we meet and stuff my mum also really likes you and she always asks about you and honestly i told her its your birthday today well i told her yesterday for today and she told me to tell you happy birthday 100 more to come your just so perfect baby ur voice that face those eyes that smile everything about you is so precious after all i got the most beautiful woman on this earth and ofc ill be jealous bcs of niggas my dear baby your literally the most precious girl on my life the most precious person in my life i love how every morning i wake up and think of you n i just smile on the thought of hsving such a gentle and loving girlfriend it feels so nice sleeping with a smile and waking up with one because someones daughter is making me the happiest man on this planet we fight of course like other couples but im sorry everytime i hurt you i try my best not to im still learning how to love you after all i havent been in a relationship this is all new to me im trying my best from the bottom of my heart love thank you for being with me when i had no confidence honestly i gave up on dating anyone then boom you came in like a miracle n changed everything i woudnt want anyone to have your spot and i dont want to love anyone besides you i love your laughter too even if you say its like a childs that voice too it gives me butterflies its cute everytime i hear it it gets me smiling like an idiot and its crazy because there was a day i told myself i woudnt find anyone and ill just be single forever but then with no intention with no interest you came to my life and changed everything for me im so gareful im so glad i dont even know the correct words to express myself on how i feel like i just feel really greteful for hsving you ss my girlfriend your caring and loving and ii love that about you i also love how you always make surd im comfortable with you having guys added on socials i mean of course im your man ill get jealous but i cant control you of course youll have some added after all you go to school you got friends i cant tell you not to have friends and thats just lovely about you highkey you brighten my day everytime i talk to you my whole moods depends on how much we talk at day i fall for you more and more everyday my heart and my mind cant get enough of you i knowwww im clingly n all obsessed but i cant control it my apologies but youll deal with it for you im willing to do everything i wont have second thoughts about you i promise you that ill do the best that i can ill try my very best to be the best man for you and treat you even better then i already am i  dont know how ill do that but ill find out somehow the same way i found you when i had no intention to date your my everything now i didnt know a person could be valued this much i never thought people truely love eachother on this generation you cant find real love but i promise you my love for you is genuine i fell for you through a screen not seeing you not feeling you not smelling your scent nothing i fell for you just by texting and thats crazy coming from me
+your my pretty girl and i appreciate you alot you mean the world to me i coudnt love another soul the way i love yours the way i love that face and that smile of yours It has been 305 days since July 25th and every moment of this relationship has meant something special to me Through all the memories laughs late night talks and little moments together my feelings have only grown stronger even though time has passed so quickly every day with you feels important and I appreciate everything we’ve shared since that day No matter what happens july 25th will always be a date I’ll remember because it marked the beginning of something meaningful in my life being with you made ordinary days feel exciting and even the smallest moments became unforgettable You’ve brought so much happiness into my life and I never expected someone could mean this much to me Sometimes I still think about how crazy it is that so much time has already passed because it still feels like everything started yesterday but at the same time it feels like you’ve been part of my life forever And through all this time my favorite thing was always having you by my side knowing there was someone who understood me cared about me and made everything feel better without even trying You became my comfort my happiness and one of the best parts of my days and through all this time my favorite thing was always having you by my side knowing there was someone who understood me cared about me and made everything feel better without even trying you became my comfort my happiness and one of the best parts of my days and no matter how many memories we already made I still want more with you because every moment together feels worth remembering and I never thought one person could change my life this much but somehow you did without even realizing it You made  feel happier than I have in a long time and every time I talk to you it feels natural like you’re the one person I never get tired of no matter how long we talk or how many times we see each other You’re always on my mind and honestly these past 10 months would not have been the same without you because you made them mean something.`;
+
+/* TYPING */
+let i = 0;
+
+function openLetter(){
+
+document.getElementById("envelope").style.display="none";
+
+document.getElementById("bearContainer").style.display="flex";
+
+document.getElementById("letter").style.display="block";
+
+document.getElementById("music").play();
+
+typeWriter();
+
+}
+
+function typeWriter(){
+
+if(i < message.length){
+
+document.getElementById("letter").innerHTML += message.charAt(i);
+
+i++;
+
+setTimeout(typeWriter,25);
+
+}
+
+}
+
+/* FALLING ROSES */
+function createRose(){
+
+const rose=document.createElement("div");
+
+rose.classList.add("rose");
+
+rose.innerHTML="🌹";
+
+rose.style.left=Math.random()*100+"vw";
+
+rose.style.animationDuration=(Math.random()*3+4)+"s";
+
+document.body.appendChild(rose);
+
+setTimeout(()=>{
+rose.remove();
+},8000);
+
+}
+
+setInterval(createRose,300);
+
+</script>
+
+</body>
+</html>
